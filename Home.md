@@ -1,4 +1,3 @@
-Welcome to the org.neuroml.export wiki!
 
 
 Welcome to the org.neuroml.export wiki!
@@ -75,7 +74,9 @@ However, the action to be taken when a Regime, OnEntry, OnEvent or Transition is
 
 Regimes are now added to ComponentFlattener :
 https://github.com/SnigdhaD/jLEMS/commit/2261e9c99217ece8099bd47cef689beefbd5b405
+
 https://github.com/LEMS/jLEMS/commit/dc9f0e0be0dd423535e031336ae720944af6b4f6
+
 https://github.com/LEMS/jLEMS/commit/82860ba63158b7dea1b8a5a40d2afed05b3b9e78
 
 Changes to BrianWriter to incorporate refractoriness :
