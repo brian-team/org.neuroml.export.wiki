@@ -20,6 +20,7 @@ However, on simulating the LEMS file with pylems, this is the result : https://g
              org.neuroml.export  v1.4.2
              org.neuroml.model   v1.4.2
              jLEMS               v0.9.7.3
+
     '''
     from brian2 import *
 
